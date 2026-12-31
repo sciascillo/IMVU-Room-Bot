@@ -82,3 +82,5 @@ TaeRoomBot è stata creata per esplorare quella direzione, ma al momento questo 
 ## English summary
 
 IMVU-Room-Bot is an original prototype combining music, chat moderation, and people presence/watchlist features in one official IMVU Live Room Lua script. Run `scripts/diagnostic.lua` first to verify scripting access, chat events, screen placement, and embedded YouTube playback. The official API only works inside enabled Live Rooms and cannot track people in other rooms or read private messages.
+
+[![🥟 Buy me a Panzerotto](https://img.shields.io/badge/%F0%9F%A5%9F_Buy_me_a_Panzerotto-7c3aed?style=for-the-badge)](https://buymeacoffee.com/sciascillo)
